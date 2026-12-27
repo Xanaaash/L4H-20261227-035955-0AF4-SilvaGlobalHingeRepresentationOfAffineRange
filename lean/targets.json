@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "f8ecd74bc27771b3e54776efd8b2b9287a1f8d271f184fbbb2582d1e9d20a84e",
-      "source": {
-        "revision": "fe9a9d66ad7b1cb78918b9b1681901c06e5d5d9b",
-        "path": "README.md",
-        "sha256": "d66b2d9e53312ae9f0d0d8433e7cf47674b61de8a36124a327a31dadcc65098a",
-        "authors": [
-          "A. M. Silva"
-        ],
-        "locator": "Appendix A, p. 10, replacement paragraph after Lemma 1, finite hinge representation",
-        "prior_credit": "A. M. Silva derives the hinge representation and weight bound in the replacement paragraph after Lemma 1."
-      },
       "reading": {
         "en": {
           "statement": "Let \\(I\\) be a finite nonempty index set, \\(M\\ge0\\), and \\(s_i,c_i\\in\\mathbb R\\) with \\(|s_i|\\le M\\) for all \\(i\\). Define \\(v(x)=\\max_{i\\in I}(s_i x+c_i)-\\min_{i\\in I}(s_i x+c_i)\\). Then \\(v\\) is convex and piecewise affine, with affine-piece slopes in \\([-2M,2M]\\). On all of \\(\\mathbb R\\), \\(v(x)=\\alpha+\\beta x+\\sum_{j=1}^k w_j(x-t_j)_+\\) for a finite \\(k\\), real coefficients and breakpoints, \\(w_j\\ge0\\), and \\(\\sum_jw_j\\le4M\\).",
@@ -35,7 +23,43 @@
           "title": "仿射函数族极差的全实轴正部表示",
           "value": "该结论给出整条实线上的有限非负权重表示，并对任意这样的极差给出一致的总权重上界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "One function gives identically zero range and allows the empty hinge list. Equal slopes give a constant range, including the zero slope bound.",
+        "correspondence": {
+          "conclusion": "This gives a global finite hinge representation with nonnegative weights and a uniform total-weight bound for every such range.",
+          "correspondence": "Every displayed conclusion is a separate conjunct. The clause map identifies each binding and mathematical conclusion.",
+          "definitions": "The named Lean definitions give the mathematical functions in the bilingual statement.",
+          "hypotheses": "The target uses the domains and hypotheses of the cited paragraph.",
+          "reviewer": "site-review-LVjZrFd8ckAf_QChlwuyu6tWLVuetQjSAIoUrytJ0aA",
+          "scope": "The input is a finite nonempty family of real affine functions with a common nonnegative bound on absolute slopes.",
+          "source_statement": "The input is a finite nonempty family of real affine functions with a common nonnegative bound on absolute slopes."
+        },
+        "dependencies": "Lean and Mathlib provide the real order, finite sums, integral or finite envelope definitions. No private proof is needed to understand the target.",
+        "domains": "The input is a finite nonempty family of real affine functions with a common nonnegative bound on absolute slopes.",
+        "evidence": {
+          "audit_sha256": "9cfd0b2c9c40b1022fefa30b5d8e3cbddcd5cc6cf99f40859f1889d4382d284b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2b6c1f495fbd909b7b7b6c3cfbf0d19f8d8df87f1c4bcb86cbe5d806312658f8"
+        },
+        "nonvacuity": "The two affine functions with opposite unit slopes through zero have range twice the absolute value, with one hinge of weight four.",
+        "preparer": "site-publication-fe9a9d66ad7b1cb78918b9b1681901c06e5d5d9b",
+        "reviewer": "site-review-LVjZrFd8ckAf_QChlwuyu6tWLVuetQjSAIoUrytJ0aA",
+        "source_sha256": "d66b2d9e53312ae9f0d0d8433e7cf47674b61de8a36124a327a31dadcc65098a",
+        "target_digest": "f8ecd74bc27771b3e54776efd8b2b9287a1f8d271f184fbbb2582d1e9d20a84e"
+      },
+      "source": {
+        "authors": [
+          "A. M. Silva"
+        ],
+        "locator": "Appendix A, p. 10, replacement paragraph after Lemma 1, finite hinge representation",
+        "path": "README.md",
+        "prior_credit": "A. M. Silva derives the hinge representation and weight bound in the replacement paragraph after Lemma 1.",
+        "revision": "fe9a9d66ad7b1cb78918b9b1681901c06e5d5d9b",
+        "sha256": "d66b2d9e53312ae9f0d0d8433e7cf47674b61de8a36124a327a31dadcc65098a"
+      },
+      "state": "ready",
+      "target_digest": "f8ecd74bc27771b3e54776efd8b2b9287a1f8d271f184fbbb2582d1e9d20a84e"
     }
   }
 }
