@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "One response gives a zero range everywhere, and ties between extrema are allowed.",
+      "clause": "range",
+      "conclusion": "The target studies the same real-valued range function for every real input.",
+      "definitions": "The range uses the maximum of the affine responses minus their minimum.",
+      "dependencies": "A finite maximum of the original lines and a finite maximum of their negatives add to the range.",
+      "hypotheses": "The finite set is nonempty to ensure both extrema exist. Each slope has a common magnitude bound.",
+      "nonvacuity": "The two affine responses with slopes one and negative one give a nonconstant absolute-value range.",
+      "quantifiers": "The index type and a finite nonempty set of its entries may be arbitrary.",
+      "scope_and_credit": "The construction matches the range of responses in the replacement paragraph following Lemma one.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At a crossing of two active lines the slope jump is nonnegative.",
+      "clause": "convex",
+      "conclusion": "The real range function is globally convex and admits the finite affine subdivision.",
+      "definitions": "Each affine response is convex, as is its negative, and a finite maximum preserves convexity.",
+      "dependencies": "Finite pointwise maxima preserve convexity. Adding the original and negated maxima preserves it again.",
+      "hypotheses": "Offsets are arbitrary reals and no ordering or distinctness of affine slopes is required.",
+      "nonvacuity": "The range of opposite-slope lines is a basic non-affine convex example.",
+      "quantifiers": "Convexity is asserted on the entire real line for every finite permitted family.",
+      "scope_and_credit": "This is the convex-piecewise-linear property explicitly given in the paper.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At a breakpoint the convention includes equality on the right, so the corresponding right slope can be used.",
+      "clause": "slope",
+      "conclusion": "Any two points with the same predicates of being at or beyond the breakpoints have affine difference with the chosen slope.",
+      "definitions": "The permitted slopes lie between negative twice the cap and positive twice the cap.",
+      "dependencies": "On any affine cell the range slope is a difference of two original slopes, giving the stated bound.",
+      "hypotheses": "All original slopes have magnitude at most the common nonnegative cap.",
+      "nonvacuity": "With one response or zero cap every slope of the range is zero.",
+      "quantifiers": "For every input point the formal target chooses a slope on the interval cell determined by the hinges.",
+      "scope_and_credit": "This converts the source's piecewise-linear slope statement into a full-domain finite hinge convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The list can be empty when the range is affine. Repeated breakpoints may be combined.",
+      "clause": "hinges",
+      "conclusion": "There exist affine coefficients and a finite list giving the range as an exact sum of hinges and one affine function.",
+      "definitions": "Each summand is its weight times the positive part of the input minus its breakpoint.",
+      "dependencies": "Start from the leftmost affine branch, then add a hinge for each slope increase in increasing breakpoint order.",
+      "hypotheses": "Convexity and a finite piecewise-affine decomposition ensure nonnegative successive slope jumps.",
+      "nonvacuity": "The absolute-value function is represented using one zero breakpoint and a positive jump of two.",
+      "quantifiers": "The finite list of breakpoint-weight pairs may depend on the permitted affine family.",
+      "scope_and_credit": "The explicit representation is the one used by Silva to apply the uniform hinge bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When the original slopes all vanish, the range is constant and there are no nonzero jumps.",
+      "clause": "weights",
+      "conclusion": "The sum of jump sizes is at most four times the common original slope cap.",
+      "definitions": "The total is the sum of all nonnegative coefficients attached to the hinge breakpoints.",
+      "dependencies": "Successive slope increments telescope to the final affine slope less the initial affine slope.",
+      "hypotheses": "All slopes of the range lie in the interval with endpoints negative and positive twice the cap.",
+      "nonvacuity": "With original slopes as far apart as the signed cap, the range can exhibit a positive slope jump.",
+      "quantifiers": "The bound applies to the total weight in the chosen finite representation.",
+      "scope_and_credit": "The same total-weight cap appears in the original paragraph and controls the one-bank replacement argument.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At both real tails the range is affine, and the formula reproduces those limiting branches exactly.",
+      "clause": "global",
+      "conclusion": "The assigned equality and the same-cell slope identity apply to the unbounded real domain.",
+      "definitions": "Breakpoints are arbitrary real numbers; no cutoffs to a bounded observation region are introduced.",
+      "dependencies": "Continuity at each breakpoint preserves the value when the slope is changed by adding its positive-part term.",
+      "hypotheses": "Only finitely many affine functions occur, so their nontrivial crossings form a finite real set.",
+      "nonvacuity": "For two response lines with a single crossing the global equality includes both tails and the crossing.",
+      "quantifiers": "The equality of the finite hinge sum with the range holds at every real input.",
+      "scope_and_credit": "This global exact representation is stronger than a compact-interval approximation and matches the paper's use.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2b6c1f495fbd909b7b7b6c3cfbf0d19f8d8df87f1c4bcb86cbe5d806312658f8",
+  "repository": "lean4human/L4H-20261227-035955-0AF4-SilvaGlobalHingeRepresentationOfAffineRange",
+  "reviewer_operation": "site-review-LVjZrFd8ckAf_QChlwuyu6tWLVuetQjSAIoUrytJ0aA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The source proves the finite global hinge representation. Every candidate pair of distinct affine lines has at most one intersection unless their slopes match, so only finitely many breakpoints arise. The range is convex and each linear piece has slope bounded by twice the uniform individual slope cap. Nonnegative successive slope increases give the stated finite representation. Using the right-side slope at a breakpoint gives the assigned same-cell criterion, because the active hinges are identical on both tested points. The full target elaborated with the explicit cached convexity and real imports. The assigned source and target digests match.",
+  "source_digest": "d66b2d9e53312ae9f0d0d8433e7cf47674b61de8a36124a327a31dadcc65098a",
+  "target_id": "proposition"
+}
