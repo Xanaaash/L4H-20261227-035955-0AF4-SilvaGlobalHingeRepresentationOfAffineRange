@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-035955-0AF4-SilvaGlobalHingeRepresentationOfAffineRange",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "f8ecd74bc27771b3e54776efd8b2b9287a1f8d271f184fbbb2582d1e9d20a84e",
+      "source": {
+        "revision": "fe9a9d66ad7b1cb78918b9b1681901c06e5d5d9b",
+        "path": "README.md",
+        "sha256": "d66b2d9e53312ae9f0d0d8433e7cf47674b61de8a36124a327a31dadcc65098a",
+        "authors": [
+          "A. M. Silva"
+        ],
+        "locator": "Appendix A, p. 10, replacement paragraph after Lemma 1, finite hinge representation",
+        "prior_credit": "A. M. Silva derives the hinge representation and weight bound in the replacement paragraph after Lemma 1."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let \\(I\\) be a finite nonempty index set, \\(M\\ge0\\), and \\(s_i,c_i\\in\\mathbb R\\) with \\(|s_i|\\le M\\) for all \\(i\\). Define \\(v(x)=\\max_{i\\in I}(s_i x+c_i)-\\min_{i\\in I}(s_i x+c_i)\\). Then \\(v\\) is convex and piecewise affine, with affine-piece slopes in \\([-2M,2M]\\). On all of \\(\\mathbb R\\), \\(v(x)=\\alpha+\\beta x+\\sum_{j=1}^k w_j(x-t_j)_+\\) for a finite \\(k\\), real coefficients and breakpoints, \\(w_j\\ge0\\), and \\(\\sum_jw_j\\le4M\\).",
+          "title": "Global hinge representation of the range of affine functions",
+          "value": "This gives a global finite hinge representation with nonnegative weights and a uniform total-weight bound for every such range."
+        },
+        "zh": {
+          "statement": "设 \\(I\\) 为有限非空索引集，\\(M\\ge0\\)，且每个 \\(i\\) 的实数 \\(s_i,c_i\\) 满足 \\(|s_i|\\le M\\)。令 \\(v(x)=\\max_{i\\in I}(s_i x+c_i)-\\min_{i\\in I}(s_i x+c_i)\\)。则 \\(v\\) 为凸分段仿射函数，各段斜率属于 \\([-2M,2M]\\)。存在有限个实系数和折点，使在整个 \\(\\mathbb R\\) 上 \\(v(x)=\\alpha+\\beta x+\\sum_{j=1}^k w_j(x-t_j)_+\\)，且 \\(w_j\\ge0\\)、\\(\\sum_jw_j\\le4M\\)。",
+          "title": "仿射函数族极差的全实轴正部表示",
+          "value": "该结论给出整条实线上的有限非负权重表示，并对任意这样的极差给出一致的总权重上界。"
+        }
+      }
+    }
+  }
 }
