@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "the range is a sum of two maxima of affine functions",
+      "id": "range",
+      "lean_fragment": "def silvaAffineRange",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "It is convex and piecewise linear",
+      "id": "convex",
+      "lean_fragment": "ConvexOn ℝ Set.univ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "by twice the largest absolute coupling",
+      "id": "slope",
+      "lean_fragment": "Set.Icc (-(2*M)) (2*M)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "nonnegative linear combination",
+      "id": "hinges",
+      "lean_fragment": "∀ p ∈ terms, 0 ≤ p.2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "at most four times the largest absolute coupling",
+      "id": "weights",
+      "lean_fragment": "silvaRangeTotalWeight terms ≤ 4*M",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "functions \\((x-b)_+\\)",
+      "id": "global",
+      "lean_fragment": "∀ x, silvaAffineRange lines hne slope offset x = a + b*x + silvaRangeHingeSum terms x",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-fe9a9d66ad7b1cb78918b9b1681901c06e5d5d9b",
+  "reading": {
+    "en": {
+      "contribution": "This gives a global finite hinge representation with nonnegative weights and a uniform total-weight bound for every such range.",
+      "credit": "A. M. Silva derives the hinge representation and weight bound in the replacement paragraph after Lemma 1.",
+      "motivation": "The input is a finite nonempty family of real affine functions with a common nonnegative bound on absolute slopes.",
+      "statement": "Let \\(I\\) be a finite nonempty index set, \\(M\\ge0\\), and \\(s_i,c_i\\in\\mathbb R\\) with \\(|s_i|\\le M\\) for all \\(i\\). Define \\(v(x)=\\max_{i\\in I}(s_i x+c_i)-\\min_{i\\in I}(s_i x+c_i)\\). Then \\(v\\) is convex and piecewise affine, with affine-piece slopes in \\([-2M,2M]\\). On all of \\(\\mathbb R\\), \\(v(x)=\\alpha+\\beta x+\\sum_{j=1}^k w_j(x-t_j)_+\\) for a finite \\(k\\), real coefficients and breakpoints, \\(w_j\\ge0\\), and \\(\\sum_jw_j\\le4M\\).",
+      "title": "Global hinge representation of the range of affine functions"
+    },
+    "zh": {
+      "contribution": "该结论给出整条实线上的有限非负权重表示，并对任意这样的极差给出一致的总权重上界。",
+      "credit": "A. M. Silva 在引理 1 后逐个替换自旋库的段落中推导了正部表示和总权重上界。",
+      "motivation": "输入是有限非空的实仿射函数族，所有斜率的绝对值有同一非负上界。",
+      "statement": "设 \\(I\\) 为有限非空索引集，\\(M\\ge0\\)，且每个 \\(i\\) 的实数 \\(s_i,c_i\\) 满足 \\(|s_i|\\le M\\)。令 \\(v(x)=\\max_{i\\in I}(s_i x+c_i)-\\min_{i\\in I}(s_i x+c_i)\\)。则 \\(v\\) 为凸分段仿射函数，各段斜率属于 \\([-2M,2M]\\)。存在有限个实系数和折点，使在整个 \\(\\mathbb R\\) 上 \\(v(x)=\\alpha+\\beta x+\\sum_{j=1}^k w_j(x-t_j)_+\\)，且 \\(w_j\\ge0\\)、\\(\\sum_jw_j\\le4M\\)。",
+      "title": "仿射函数族极差的全实轴正部表示"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-035955-0AF4-SilvaGlobalHingeRepresentationOfAffineRange",
+  "review_scope": {
+    "boundary_cases": "One function gives identically zero range and allows the empty hinge list. Equal slopes give a constant range, including the zero slope bound.",
+    "correspondence": {
+      "conclusion": "This gives a global finite hinge representation with nonnegative weights and a uniform total-weight bound for every such range.",
+      "correspondence": "Every displayed conclusion is a separate conjunct. The clause map identifies each binding and mathematical conclusion.",
+      "definitions": "The named Lean definitions give the mathematical functions in the bilingual statement.",
+      "hypotheses": "The target uses the domains and hypotheses of the cited paragraph.",
+      "reviewer": "site-review-LVjZrFd8ckAf_QChlwuyu6tWLVuetQjSAIoUrytJ0aA",
+      "scope": "The input is a finite nonempty family of real affine functions with a common nonnegative bound on absolute slopes.",
+      "source_statement": "The input is a finite nonempty family of real affine functions with a common nonnegative bound on absolute slopes."
+    },
+    "dependencies": "Lean and Mathlib provide the real order, finite sums, integral or finite envelope definitions. No private proof is needed to understand the target.",
+    "domains": "The input is a finite nonempty family of real affine functions with a common nonnegative bound on absolute slopes.",
+    "nonvacuity": "The two affine functions with opposite unit slopes through zero have range twice the absolute value, with one hinge of weight four.",
+    "preparer": "site-publication-fe9a9d66ad7b1cb78918b9b1681901c06e5d5d9b",
+    "reviewer": "site-review-LVjZrFd8ckAf_QChlwuyu6tWLVuetQjSAIoUrytJ0aA",
+    "source_sha256": "d66b2d9e53312ae9f0d0d8433e7cf47674b61de8a36124a327a31dadcc65098a",
+    "target_digest": "f8ecd74bc27771b3e54776efd8b2b9287a1f8d271f184fbbb2582d1e9d20a84e"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "A. M. Silva"
+    ],
+    "locator": "Appendix A, p. 10, replacement paragraph after Lemma 1, finite hinge representation",
+    "path": "README.md",
+    "prior_credit": "A. M. Silva derives the hinge representation and weight bound in the replacement paragraph after Lemma 1.",
+    "revision": "fe9a9d66ad7b1cb78918b9b1681901c06e5d5d9b",
+    "sha256": "d66b2d9e53312ae9f0d0d8433e7cf47674b61de8a36124a327a31dadcc65098a"
+  },
+  "source_digest": "d66b2d9e53312ae9f0d0d8433e7cf47674b61de8a36124a327a31dadcc65098a",
+  "sources": {
+    "README.md": {
+      "sha256": "d66b2d9e53312ae9f0d0d8433e7cf47674b61de8a36124a327a31dadcc65098a"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef silvaRangeHingeSum (terms : List (ℝ × ℝ)) (x : ℝ) : ℝ :=\n  (terms.map fun p => p.2 * max (x - p.1) 0).sum\n\ndef silvaRangeTotalWeight (terms : List (ℝ × ℝ)) : ℝ :=\n  (terms.map Prod.snd).sum\n\ndef silvaUpperEnvelope {ι : Type*} (lines : Finset ι) (hne : lines.Nonempty)\n    (slope offset : ι → ℝ) (x : ℝ) : ℝ :=\n  lines.sup' hne fun i => slope i * x + offset i\n\ndef silvaAffineRange {ι : Type*} (lines : Finset ι) (hne : lines.Nonempty)\n    (slope offset : ι → ℝ) (x : ℝ) : ℝ :=\n  silvaUpperEnvelope lines hne slope offset x - lines.inf' hne (fun i => slope i * x + offset i)\n\ndef wishpool_target_prop : Prop :=\n  ∀ (ι : Type) (lines : Finset ι) (hne : lines.Nonempty)\n    (slope offset : ι → ℝ) (M : ℝ), 0 ≤ M → (∀ i ∈ lines, |slope i| ≤ M) →\n    ConvexOn ℝ Set.univ (silvaAffineRange lines hne slope offset) ∧\n    ∃ (a b : ℝ) (terms : List (ℝ × ℝ)),\n      (∀ p ∈ terms, 0 ≤ p.2) ∧ silvaRangeTotalWeight terms ≤ 4*M ∧\n      (∀ x, silvaAffineRange lines hne slope offset x = a + b*x + silvaRangeHingeSum terms x) ∧\n      ∀ x, ∃ d ∈ Set.Icc (-(2*M)) (2*M), ∀ y,\n        (∀ p ∈ terms, (p.1 ≤ x ↔ p.1 ≤ y)) →\n          silvaAffineRange lines hne slope offset y - silvaAffineRange lines hne slope offset x =\n            d * (y - x)\n",
+    "state": "preparing",
+    "target_digest": "f8ecd74bc27771b3e54776efd8b2b9287a1f8d271f184fbbb2582d1e9d20a84e"
+  },
+  "target_id": "proposition"
+}
